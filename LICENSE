@@ -1,0 +1,18 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Daniele Orso
+
+The written materials in this project — README.md, protocol.md, and any figures
+or text deposited here — are licensed under CC BY 4.0. You are free to share and
+adapt them for any purpose, including commercially, provided you give
+appropriate credit, link to the license, and indicate if changes were made.
+
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The analysis code in code/ is licensed separately under the MIT License; see
+code/LICENSE.
+
+No patient-level data are included in this project. MIMIC-IV is available to
+credentialed users through PhysioNet under its own data use agreement; VitalDB
+is available under CC BY 4.0 from Seoul National University Hospital. Neither
+dataset is redistributed here.

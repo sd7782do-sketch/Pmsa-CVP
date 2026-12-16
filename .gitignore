@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/README.md
+!/CITATION.cff
+!/LICENSE
+!/protocol.md
+!/code/
+!/code/LICENSE
+!/code/pmsa_pipeline_finale.R
+!/code/pmsa_v6_revisione.R
+!/code/pmsa_v7_coerenza.R
+!/code/check_and_figure4.R

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated study when using this code."
+title: "Central venous pressure dominates changes in analogue mean systemic filling pressure: a two-cohort study"
+type: software
+authors:
+  - family-names: Orso
+    given-names: Daniele
+    orcid: "https://orcid.org/0000-0001-7136-0343"
+license: MIT
